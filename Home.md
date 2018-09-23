@@ -4,7 +4,7 @@ Let's use this page as a common ground for all Wiki pages. As such, we have to e
 
 ## QMaven's folder structure
 
-QMaven uses two different file-system locations to store its files:
+QMaven uses three different file-system locations to store its files:
 
 1. `<app-folder>` -> `/share/<static-data>/.qpkg/QMaven3`
 2. `<data-folder>` -> `/share/<static-data>/.qpkg/.maven`
