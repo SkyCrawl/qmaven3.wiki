@@ -8,11 +8,11 @@ QMaven uses three different file-system locations to store its files:
 
 1. `<app-folder>` -> `/share/<static-data>/.qpkg/QMaven3`
 2. `<data-folder>` -> `/share/<static-data>/.qpkg/.maven`
-3. `<m2-folder>` -> `/share/homes/<user>/.m2`
+3. `<m2-folder>` -> `/<user-home>/.m2`
 
 Notes:
 * The `<static-data>` folder is usually one of `MD0_DATA`, `HDA_DATA`, `CACHEDEV1_DATA`. If you don't know, use the `/sbin/getcfg QMaven3 Install_Path -f /etc/config/qpkg.conf` command to find the exact location for you.
-* The `<m2-folder>` folder is actually created and managed by Maven - it is only mentioned here so that you don't have to search for it. The `<user>` placeholder denotes the user who executed the `mvn` command.
+* The `<m2-folder>` is actually created and managed by Maven - it is only mentioned here so that you don't have to search for it. The `<user-home>` placeholder denotes the HOME folder of the user who executed the `mvn` command.
 
 ## QMaven's log files
 
