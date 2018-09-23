@@ -1,4 +1,4 @@
-Welcome to QMaven3's wiki! Use menu on the right to find the desired article.
+Welcome to QMaven's wiki! Use menu on the right to find the desired article.
 
 Let's use this page as a common ground for all Wiki pages. As such, we have to explain several things.
 
@@ -11,8 +11,8 @@ QMaven uses two different file-system locations to store its files:
 
 Notes:
 * The `<static-data>` folder is usually `MD0_DATA`, `HDA_DATA`, `CACHEDEV1_DATA` etc.
-* If you don't know, the `find / -name "QMaven3"` command will find the exact location for you.
+* If you don't know, use the `/sbin/getcfg QMaven3 Install_Path -f /etc/config/qpkg.conf` command to find the exact location for you.
 
 ## QMaven's log files
 
-Currently, there's only the installation log: `<application-folder>/install.log` or `/var/log/coldsweat-install-tmp.log` (if installation was really not successful).
+Currently, there's only the installation log: `<application-folder>/install.log` or `/var/log/coldsweat-install-tmp.log` (if installation was __really__ not successful).
